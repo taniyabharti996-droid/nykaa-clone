@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>User Profile</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+NYKAA
+</div>
+
+<div class="profile-top">
+
+<h2 id="username"></h2>
+
+<button class="logout-btn"
+onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+</nav>
+
+<!-- PROFILE SECTION -->
+
+<div class="profile-container">
+
+<div class="profile-sidebar">
+
+<div class="profile-avatar"
+id="profileAvatar">
+
+</div>
+
+<h3 id="profileName"></h3>
+
+<ul>
+
+<li onclick="showOrders()">
+<i class="fa-solid fa-box"></i>
+My Orders
+</li>
+
+<li onclick="window.location.href='wishlist.html'">
+<i class="fa-regular fa-heart"></i>
+Wishlist
+</li>
+
+<li onclick="showAddress()">
+<i class="fa-solid fa-location-dot"></i>
+Saved Address
+</li>
+
+<li onclick="showCoupons()">
+<i class="fa-solid fa-ticket"></i>
+Coupons
+</li>
+
+<li onclick="showPayments()">
+<i class="fa-solid fa-credit-card"></i>
+Payments
+</li>
+
+<li onclick="showEditProfile()">
+<i class="fa-solid fa-user-pen"></i>
+Edit Profile
+</li>
+
+</ul>
+</div>
+
+<div class="profile-content">
+
+<!-- DASHBOARD -->
+
+<div id="dashboardSection">
+
+<h1>
+Welcome Back 👋
+</h1>
+
+<p>
+Manage your profile, orders,
+wishlist and addresses.
+</p>
+
+<div class="profile-cards">
+
+<div class="profile-card"
+onclick="showOrders()">
+
+<h2>Orders</h2>
+
+<p>Track all your orders</p>
+
+<div class="profile-card"
+onclick="window.location.href='wishlist.html'">
+
+<h2>Wishlist</h2>
+
+<p>Save favourite products</p>
+
+</div>
+
+<div class="profile-card"
+onclick="showCoupons()">
+
+<h2>Coupons</h2>
+
+<p>View available offers</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ORDERS -->
+
+<div id="ordersSection"
+style="display:none;">
+
+<h1>My Orders</h1>
+
+<div id="ordersContainer"></div>
+
+</div>
+
+
+<!-- ADDRESS -->
+
+<div id="addressSection"
+style="display:none;">
+
+<h1>Saved Address</h1>
+
+<textarea id="addressInput"
+placeholder="Enter your address"></textarea>
+
+<button onclick="saveAddress()">
+Save Address
+</button>
+
+<p id="savedAddress"></p>
+
+</div>
+
+<!-- COUPONS -->
+
+<div id="couponSection"
+style="display:none;">
+
+<h1>Coupons</h1>
+
+<div class="coupon-box">
+
+<h3>NYKAA50</h3>
+
+<p>Get 50% OFF upto ₹500</p>
+
+</div>
+
+<div class="coupon-box">
+
+<h3>WELCOME20</h3>
+
+<p>20% OFF on first order</p>
+
+</div>
+
+</div>
+
+<!-- PAYMENTS -->
+
+<div id="paymentSection"
+style="display:none;">
+
+<h1>Saved Payments</h1>
+
+<p>No cards added</p>
+
+</div>
+
+<!-- EDIT PROFILE -->
+
+<div id="editProfileSection"
+style="display:none;">
+
+<h1>Edit Profile</h1>
+
+<input type="text"
+id="editName"
+placeholder="Edit Name">
+
+<button onclick="saveProfile()">
+Save Changes
+</button>
+
+</div>
+
+</div>
+<script>
+
+let user =
+localStorage.getItem("loggedInUser");
+console.log(user);
+
+if(!user){
+
+window.location.href =
+"index.html";
+
+}
+
+document.getElementById("username")
+.innerText = user;
+
+document.getElementById("profileName")
+.innerText = user;
+
+document.getElementById("profileAvatar")
+.innerText =
+user.charAt(0).toUpperCase();
+
+function hideAllSections(){
+
+document.getElementById("dashboardSection").style.display="none";
+
+document.getElementById("ordersSection").style.display="none";
+
+document.getElementById("wishlistSection").style.display="none";
+
+document.getElementById("addressSection").style.display="none";
+
+document.getElementById("couponSection").style.display="none";
+
+document.getElementById("paymentSection").style.display="none";
+
+document.getElementById("editProfileSection").style.display="none";
+
+}
+
+function showOrders(){
+
+hideAllSections();
+
+document.getElementById("ordersSection")
+.style.display="block";
+
+let cart =
+JSON.parse(localStorage.getItem("cart")) || [];
+
+let container =
+document.getElementById("ordersContainer");
+
+container.innerHTML="";
+
+if(cart.length===0){
+
+container.innerHTML =
+"<h3>No Orders Yet</h3>";
+
+}else{
+
+cart.forEach(product=>{
+
+container.innerHTML += `
+
+<div class="profile-product">
+
+<img src="${product.image}">
+
+<div>
+
+<h3>${product.name}</h3>
+
+<p>₹${product.price}</p>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+}
+
+function showAddress(){
+
+hideAllSections();
+
+document.getElementById("addressSection")
+.style.display="block";
+
+let address =
+localStorage.getItem("userAddress");
+
+if(address){
+
+document.getElementById("savedAddress")
+.innerText = address;
+
+}
+
+}
+
+function saveAddress(){
+
+let address =
+document.getElementById("addressInput").value;
+
+localStorage.setItem(
+"userAddress",
+address
+);
+
+document.getElementById("savedAddress")
+.innerText = address;
+
+alert("Address Saved");
+
+}
+
+function showCoupons(){
+
+hideAllSections();
+
+document.getElementById("couponSection")
+.style.display="block";
+
+}
+
+function showPayments(){
+
+hideAllSections();
+
+document.getElementById("paymentSection")
+.style.display="block";
+
+}
+
+function showEditProfile(){
+
+hideAllSections();
+
+document.getElementById("editProfileSection")
+.style.display="block";
+
+}
+
+function saveProfile(){
+
+let newName =
+document.getElementById("editName").value;
+
+localStorage.setItem(
+"loggedInUser",
+newName
+);
+
+alert("Profile Updated");
+
+location.reload();
+
+}
+
+function logout(){
+
+localStorage.removeItem(
+"loggedInUser"
+);
+
+window.location.href =
+"index.html";
+
+}
+
+
+
+
+function loadNavbar() {
+
+    const cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    const wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    const user =
+    localStorage.getItem("loggedInUser");
+
+    const cartCount =
+    document.getElementById("cartCount");
+
+    const wishlistCount =
+    document.getElementById("wishlistCount");
+
+    if(cartCount){
+        cartCount.innerText = cart.length;
+    }
+
+    if(wishlistCount){
+        wishlistCount.innerText = wishlist.length;
+    }
+
+    const userSection =
+    document.getElementById("userSection");
+
+    if(userSection && user){
+
+        userSection.innerHTML = `
+        <span class="user-name">
+        Hi, ${user}
+        </span>
+        `;
+
+    }
+}
+
+loadNavbar();
+</script>
+
+
+
+<script src="navbar.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Nykaa Clone</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- TOP HEADER -->
+
+<div class="top-header">
+
+<div class="offer">
+BEAUTY BONANZA Get Your Amazing Deals
+</div>
+
+<div class="top-links">
+
+<span>
+<i class="fa-solid fa-mobile-screen"></i>
+Get App
+</span>
+
+<span>
+<i class="fa-solid fa-location-dot"></i>
+Store & Events
+</span>
+
+<span>
+<i class="fa-regular fa-credit-card"></i>
+Gift Card
+</span>
+
+<span>
+<i class="fa-regular fa-circle-question"></i>
+Help
+</span>
+
+</div>
+
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+NYKAA
+</div>
+
+<ul class="nav-menu">
+
+<li>Categories</li>
+<li>Brands</li>
+<li>Luxe</li>
+<li>Nykaa Fashion</li>
+<li>Beauty Advice</li>
+
+</ul>
+
+<div class="nav-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Products">
+
+<div id="searchResults"></div>
+
+</div>
+
+<button class="signin-btn"
+onclick="openModal()">
+
+Sign In
+
+</button>
+
+<!-- PROFILE ICON -->
+
+<div class="icon-box"
+onclick="window.location.href='profile.html'">
+
+<i class="fa-regular fa-user"></i>
+
+</div>
+
+<!-- WISHLIST -->
+
+<div class="icon-box"
+onclick="window.location.href='wishlist.html'">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishlistCount">0</span>
+
+</div>
+
+<!-- CART -->
+
+<div class="icon-box"
+onclick="window.location.href='cart.html'">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</div>
+</div>
+
+</nav>
+
+<!-- CATEGORY BAR -->
+
+<div class="category-bar">
+
+<ul>
+
+<!-- MAKEUP -->
+
+<li class="dropdown">
+
+Makeup
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Face Makeup</h4>
+
+<a href="category.html?category=foundation">
+Foundation
+</a>
+
+<a href="category.html?category=concealer">
+Concealer
+</a>
+
+<a href="category.html?category=compact">
+Compact
+</a>
+
+<a href="category.html?category=primer">
+Primer
+</a>
+
+</div>
+
+<div class="menu-column">
+
+<h4>Eye Makeup</h4>
+
+<a href="category.html?category=mascara">
+Mascara
+</a>
+
+<a href="category.html?category=kajal">
+Kajal
+</a>
+
+<a href="category.html?category=eyeshadow">
+Eyeshadow
+</a>
+
+</div>
+
+<div class="menu-column">
+
+<h4>Lips</h4>
+
+<a href="category.html?category=lipstick">
+Lipstick
+</a>
+
+<a href="category.html?category=lipbalm">
+Lip Balm
+</a>
+
+<a href="category.html?category=lipgloss">
+Lip Gloss
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!-- SKIN -->
+
+<li class="dropdown">
+
+Skin
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Skin Care</h4>
+
+<a href="category.html?category=facewash">
+Face Wash
+</a>
+
+<a href="category.html?category=serum">
+Serum
+</a>
+
+<a href="category.html?category=moisturizer">
+Moisturizer
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!-- HAIR -->
+
+<li class="dropdown">
+
+Hair
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Hair Care</h4>
+
+<a href="category.html?category=shampoo">
+Shampoo
+</a>
+
+<a href="category.html?category=conditioner">
+Conditioner
+</a>
+
+<a href="category.html?category=hairoil">
+Hair Oil
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!--Bath & Body-->
+
+<li class="dropdown">
+
+Bath & Body
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Bath & Body</h4>
+
+<a href="category.html?category=Body wash">
+Body wash
+</a>
+
+<a href="category.html?category=Body scrub">
+Body scrub
+</a>
+
+<a href="category.html?category=Body lotion">
+Body lotion
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+<!--Men-->
+
+<li class="dropdown">
+
+Men
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Bath & Body</h4>
+
+<a href="category.html?category=Beard oil">
+Beard oil
+</a>
+
+<a href="category.html?category=Beard wax">
+Beard wax
+</a>
+
+<a href="category.html?category=Beard softener">
+Beard softener
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+<!--Fragrance-->
+
+<li class="dropdown">
+
+Fregrance
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Fragrance</h4>
+
+<a href="category.html?category=Fruity">
+Fruity
+</a>
+
+<a href="category.html?category=Floral">
+Floral
+</a>
+
+<a href="category.html?category=Woody">
+Woody
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+
+</ul>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero-section">
+
+<div class="hero-card">
+
+<img src="https://images-static.nykaa.com/creatives/0000ecb9-1381-4fc2-baf4-88d427cf4f1d/default.jpg?tr=cm-pad_resize,w-900">
+
+<div class="hero-content">
+
+<h2>Overnight Mask
+With PDRN & Kojic!</h2>
+
+ <button onclick="window.location.href='product.html?id=1'">
+        Shop Now →
+    </button>
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<img src="https://images-static.nykaa.com/creatives/db2df6b0-7368-405d-bced-3a45856d90c8/default.jpg?tr=cm-pad_resize,w-900">
+
+<div class="hero-content">
+
+<h2>Up To 20% Off</h2>
+
+<p>On Bestsellers!</p>
+
+<button>
+Shop Now
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<img src="https://images-static.nykaa.com/uploads/7313f67f-6312-41ec-8712-1f636584d7e8.jpg?tr=cm-pad_resize,w-900">
+
+<div class="hero-content">
+
+<h2>Upto 55% Off</h2>
+
+<p>Be Better You!</p>
+
+<button>
+Shop
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BEAUTY BFF SECTION -->
+
+<section class="beauty-bff">
+
+<h2 class="bff-title">
+Your Beauty BFF Is Here!
+</h2>
+
+<div class="bff-banner">
+
+<img src="https://images-static.nykaa.com/uploads/534900d4-50d4-4d22-8586-1c7496e7235b.png?tr=cm-pad_resize,w-1800"
+alt="Beauty Banner">
+
+</div>
+
+</section>
+
+
+<!-- BEAUTY CATEGORIES -->
+
+<section class="beauty-categories">
+
+<div class="beauty-card"
+onclick="openCategoryPage('skin')">
+
+<img src="https://images-static.nykaa.com/uploads/2c44aec4-67e0-4d38-aa99-b4c81b07c5da.jpg?tr=cm-pad_resize,w-450">
+
+<h3>skin</h3>
+
+</div>
+
+<div class="beauty-card"
+onclick="openCategoryPage('tools')">
+
+<img src="https://images-static.nykaa.com/uploads/fc1a4d2c-040e-45e9-bbed-0d22467cd112.jpg?tr=cm-pad_resize,w-450">
+
+<h3>tools</h3>
+
+</div>
+
+<div class="beauty-card"
+onclick="openCategoryPage('hair')">
+
+<img src="https://images-static.nykaa.com/uploads/963fc0f3-5279-4701-9cf8-90579aa6726d.jpg?tr=cm-pad_resize,w-450">
+
+<h3>hair</h3>
+
+</div>
+
+<div class="beauty-card"
+onclick="openCategoryPage('wanderlust')">
+
+<img src="https://images-static.nykaa.com/uploads/98a83a53-a37f-44e2-bf73-2f352136fd7b.jpg?tr=cm-pad_resize,w-450">
+
+<h3>wanderlust</h3>
+
+</div>
+
+<div class="beauty-card"
+onclick="openCategoryPage('perfume')">
+
+<img src="https://images-static.nykaa.com/uploads/2b98013d-a3b9-456c-8fbb-5a441db61a44.jpg?tr=cm-pad_resize,w-450">
+
+<h3>perfume</h3>
+
+</div>
+
+<div class="beauty-card"
+onclick="openCategoryPage('makeup')">
+
+<img src="https://images-static.nykaa.com/uploads/d34d6043-8de4-464f-b624-81853bde56a0.jpg?tr=cm-pad_resize,w-450">
+
+<h3>makeup</h3>
+
+</div>
+
+</section>
+
+
+
+
+<!-- LOGIN MODAL -->
+
+<div class="auth-modal"
+id="authModal">
+
+<div class="auth-box">
+
+<span class="close-btn"
+onclick="closeModal()">
+
+&times;
+
+</span>
+
+<!-- LOGIN -->
+
+<div id="loginForm">
+
+<h2>Login</h2>
+
+<input type="email"
+id="loginEmail"
+placeholder="Email">
+
+<input type="password"
+id="loginPassword"
+placeholder="Password">
+
+<button onclick="loginUser()">
+Login
+</button>
+
+<p>
+
+Don't have account?
+
+<span onclick="showSignup()">
+Sign Up
+</span>
+
+</p>
+
+</div>
+
+<!-- SIGNUP -->
+
+<div id="signupForm"
+style="display:none;">
+
+<h2>Create Account</h2>
+
+<input type="text"
+id="signupName"
+placeholder="Name">
+
+<input type="email"
+id="signupEmail"
+placeholder="Email">
+
+<input type="password"
+id="signupPassword"
+placeholder="Password">
+
+<button onclick="signupUser()">
+Sign Up
+</button>
+
+<p>
+
+Already have account?
+
+<span onclick="showLogin()">
+Login
+</span>
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script src="navbar.js"></script>
+
+</body>
+</html>

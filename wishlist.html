@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>My Wishlist</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+NYKAA
+</div>
+
+<ul class="nav-menu">
+
+<li>Categories</li>
+<li>Brands</li>
+<li>Luxe</li>
+<li>Nykaa Fashion</li>
+<li>Beauty Advice</li>
+
+</ul>
+
+<div class="nav-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input type="text"
+placeholder="Search on Nykaa">
+
+</div>
+
+ <a href="profile.html" id="userSection" class="user-profile">
+        Hi, taniya
+    </a>
+
+    <a href="profile.html" class="icon-box">
+    <i class="fa-regular fa-user"></i>
+</div>
+
+<a href="wishlist.html" class="icon-box">
+    <i class="fa-regular fa-heart"></i>
+    <span id="wishlistCount">0</span>
+</a>
+
+<a href="cart.html" class="icon-box">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span id="cartCount">0</span>
+</a>
+
+</div>
+
+</nav>
+
+<!-- WISHLIST PAGE -->
+
+<div class="wishlist-page">
+
+<!-- LEFT SIDEBAR -->
+
+<div class="wishlist-sidebar">
+
+<ul>
+
+<li>
+<i class="fa-regular fa-heart"></i>
+My Wishlist
+</li>
+
+<li>
+<a href="cart.html">
+<i class="fa-solid fa-bag-shopping"></i>
+My Bag
+</a>
+</li>
+
+<li>
+<i class="fa-regular fa-credit-card"></i>
+Saved Payments
+</li>
+
+<li>
+<i class="fa-solid fa-arrow-right-from-bracket"></i>
+Logout
+</li>
+
+</ul>
+
+</div>
+
+<!-- PRODUCTS -->
+
+<div class="wishlist-content">
+
+<div id="wishlistContainer"
+class="wishlist-grid">
+
+</div>
+
+</div>
+
+</div>
+
+<script src="wishlist.js"></script>
+<script>
+function loadNavbar() {
+
+    const cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    const wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    const user =
+    localStorage.getItem("loggedInUser");
+
+    const cartCount =
+    document.getElementById("cartCount");
+
+    const wishlistCount =
+    document.getElementById("wishlistCount");
+
+    if(cartCount){
+        cartCount.innerText = cart.length;
+    }
+
+    if(wishlistCount){
+        wishlistCount.innerText = wishlist.length;
+    }
+
+    const userSection =
+    document.getElementById("userSection");
+
+    if(userSection && user){
+
+        if(user){
+
+            userSection.innerHTML = `
+                <span class="user-name">
+                    Hi, ${user}
+                </span>
+            `;
+
+        }else{
+
+            userSection.innerHTML = `
+                <i class="fa-regular fa-user"></i>
+            `;
+
+        }
+    }
+}
+
+loadNavbar();
+</script>
+
+<script src="navbar.js"></script>
+
+</body>
+
+</html>

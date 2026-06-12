@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Nykaa Clone</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- TOP HEADER -->
+
+<div class="top-header">
+
+<div class="offer">
+BEAUTY BONANZA Get Your Amazing Deals
+</div>
+
+<div class="top-links">
+
+<span>
+<i class="fa-solid fa-mobile-screen"></i>
+Get App
+</span>
+
+<span>
+<i class="fa-solid fa-location-dot"></i>
+Store & Events
+</span>
+
+<span>
+<i class="fa-regular fa-credit-card"></i>
+Gift Card
+</span>
+
+<span>
+<i class="fa-regular fa-circle-question"></i>
+Help
+</span>
+
+</div>
+
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+NYKAA
+</div>
+
+<ul class="nav-menu">
+
+<li>Categories</li>
+<li>Brands</li>
+<li>Luxe</li>
+<li>Nykaa Fashion</li>
+<li>Beauty Advice</li>
+
+</ul>
+
+<div class="nav-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input type="text"
+id="searchInput"
+placeholder="Search Products">
+
+</div>
+
+<div id="userSection"></div>
+
+<!-- PROFILE ICON -->
+
+<div class="icon-box"
+onclick="window.location.href='profile.html'">
+
+<i class="fa-regular fa-user"></i>
+
+</div>
+
+<!-- WISHLIST -->
+
+<div class="icon-box"
+onclick="window.location.href='wishlist.html'">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishlistCount">0</span>
+
+</div>
+
+<!-- CART -->
+
+<div class="icon-box"
+onclick="window.location.href='cart.html'">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</div>
+</div>
+
+</nav>
+
+<!-- CATEGORY BAR -->
+
+<div class="category-bar">
+
+<ul>
+
+<!-- MAKEUP -->
+
+<li class="dropdown">
+
+Makeup
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Face Makeup</h4>
+
+<a href="category.html?category=foundation">
+Foundation
+</a>
+
+<a href="category.html?category=concealer">
+Concealer
+</a>
+
+<a href="category.html?category=compact">
+Compact
+</a>
+
+<a href="category.html?category=primer">
+Primer
+</a>
+
+</div>
+
+<div class="menu-column">
+
+<h4>Eye Makeup</h4>
+
+<a href="category.html?category=mascara">
+Mascara
+</a>
+
+<a href="category.html?category=kajal">
+Kajal
+</a>
+
+<a href="category.html?category=eyeshadow">
+Eyeshadow
+</a>
+
+</div>
+
+<div class="menu-column">
+
+<h4>Lips</h4>
+
+<a href="category.html?category=lipstick">
+Lipstick
+</a>
+
+<a href="category.html?category=lipbalm">
+Lip Balm
+</a>
+
+<a href="category.html?category=lipgloss">
+Lip Gloss
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!-- SKIN -->
+
+<li class="dropdown">
+
+Skin
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Skin Care</h4>
+
+<a href="category.html?category=facewash">
+Face Wash
+</a>
+
+<a href="category.html?category=serum">
+Serum
+</a>
+
+<a href="category.html?category=moisturizer">
+Moisturizer
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!-- HAIR -->
+
+<li class="dropdown">
+
+Hair
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Hair Care</h4>
+
+<a href="category.html?category=shampoo">
+Shampoo
+</a>
+
+<a href="category.html?category=conditioner">
+Conditioner
+</a>
+
+<a href="category.html?category=hairoil">
+Hair Oil
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!--Bath & Body-->
+
+<li class="dropdown">
+
+Bath & Body
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Bath & Body</h4>
+
+<a href="category.html?category=Body wash">
+Body wash
+</a>
+
+<a href="category.html?category=Body scrub">
+Body scrub
+</a>
+
+<a href="category.html?category=Body lotion">
+Body lotion
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+<!--Men-->
+
+<li class="dropdown">
+
+Men
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Bath & Body</h4>
+
+<a href="category.html?category=Beard oil">
+Beard oil
+</a>
+
+<a href="category.html?category=Beard wax">
+Beard wax
+</a>
+
+<a href="category.html?category=Beard softener">
+Beard softener
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+<!--Fragrance-->
+
+<li class="dropdown">
+
+Fregrance
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Fragrance</h4>
+
+<a href="category.html?category=Fruity">
+Fruity
+</a>
+
+<a href="category.html?category=Floral">
+Floral
+</a>
+
+<a href="category.html?category=Woody">
+Woody
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+
+</ul>
+
+</div>
+
+<div class="product-page"
+id="productPage">
+
+</div>
+
+<script>
+
+const product =
+JSON.parse(localStorage.getItem("selectedProduct"));
+
+if(!product){
+
+window.location.href = "index.html";
+
+}
+const container =
+document.getElementById("productPage");
+
+container.innerHTML = `
+
+<div class="product-details-layout">
+
+<div class="product-image-section">
+
+<img
+src="${product.image}"
+alt="${product.name}"
+onerror="this.src='https://via.placeholder.com/400'">
+
+</div>
+
+<div class="product-info-section">
+
+<h1>${product.name}</h1>
+
+<div class="rating-box">
+
+${product.rating}
+
+<span>
+( ${product.reviews} Reviews )
+</span>
+
+</div>
+
+<div class="price-section">
+
+<span class="new-price">
+₹${product.price}
+</span>
+
+<span class="old-price">
+₹${product.oldPrice}
+</span>
+
+<span class="discount-text">
+${product.discount}
+</span>
+
+</div>
+
+<p class="product-description">
+
+Experience premium beauty care with
+${product.name}.
+Specially designed for glowing skin,
+smooth texture and long lasting results.
+
+</p>
+
+<div class="product-buttons">
+
+<button class="bag-btn"
+id="bagBtn"
+onclick="addToBag()">
+
+Add To Bag
+
+<span class="bag-arrow">
+›
+</span>
+
+</button>
+
+<button class="wishlist-icon-btn"
+id="wishlistBtn"
+onclick="toggleWishlist()">
+
+♡
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+/* ADD TO BAG */
+
+function addToBag(){
+
+let cart =
+JSON.parse(localStorage.getItem("cart")) || [];
+
+const bagBtn =
+document.getElementById("bagBtn");
+
+/* CHECK DUPLICATE */
+
+const existing =
+cart.find(item => item.name === product.name);
+
+if(existing){
+
+bagBtn.innerHTML =
+'Added To Bag <span class="bag-arrow">›</span>';
+
+bagBtn.classList.add("added");
+
+return;
+
+}
+
+/* CREATE UNIQUE ID */
+
+product.id = Date.now();
+
+product.price = Number(product.price);
+
+
+
+/* ADD PRODUCT */
+
+cart.push(product);
+
+localStorage.setItem(
+"cart",
+JSON.stringify(cart)
+);
+updateCounts();
+/* BUTTON STYLE */
+
+bagBtn.innerHTML =
+'Added To Bag <span class="bag-arrow">›</span>';
+
+bagBtn.classList.add("added");
+
+}
+
+
+
+/* WISHLIST */
+
+function toggleWishlist(){
+
+let wishlist =
+JSON.parse(localStorage.getItem("wishlist")) || [];
+
+const button =
+document.getElementById("wishlistBtn");
+
+const existing =
+wishlist.find(item => item.name === product.name);
+
+
+
+/* REMOVE */
+
+if(existing){
+
+wishlist =
+wishlist.filter(
+item => item.name !== product.name
+);
+
+button.classList.remove("active");
+
+button.innerHTML = "♡";
+
+}
+
+
+
+/* ADD */
+
+else{
+
+/* CREATE UNIQUE ID */
+
+product.id = Date.now();
+
+/* NORMALIZE */
+
+product.img =
+product.img || product.image;
+
+product.title =
+product.title || product.name;
+
+/* ADD */
+
+wishlist.push(product);
+
+button.classList.add("active");
+
+button.innerHTML = "♥";
+
+}
+
+
+/* SAVE */
+
+localStorage.setItem(
+"wishlist",
+JSON.stringify(wishlist)
+);
+updateCounts();
+
+}
+
+function updateCounts(){
+
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    let wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    document.getElementById("cartCount").innerText =
+    cart.length;
+
+    document.getElementById("wishlistCount").innerText =
+    wishlist.length;
+}
+
+/* LOAD SAVED STATE */
+
+window.onload = function(){
+updateCounts();
+
+/* BAG */
+
+let cart =
+JSON.parse(localStorage.getItem("cart")) || [];
+
+const bagBtn=
+document.getElementById("bagBtn");
+
+const cartProduct =
+cart.find(item => item.name === product.name);
+
+if(cartProduct){
+
+bagBtn.innerHTML =
+'Added To Bag <span class="bag-arrow">›</span>';
+
+bagBtn.classList.add("added");
+
+}
+
+
+
+/* WISHLIST */
+
+let wishlist =
+JSON.parse(localStorage.getItem("wishlist")) || [];
+
+const wishlistBtn =
+document.getElementById("wishlistBtn");
+
+const wishProduct =
+wishlist.find(item => item.name === product.name);
+
+if(wishProduct){
+
+wishlistBtn.classList.add("active");
+
+wishlistBtn.innerHTML = "♥";
+
+}
+
+}
+
+/* SEARCH FUNCTION */
+
+const searchInput =
+document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup", function(e){
+
+if(e.key === "Enter"){
+
+const searchValue =
+searchInput.value.toLowerCase().trim();
+
+/* GET ALL PRODUCTS */
+
+const allProducts =
+JSON.parse(localStorage.getItem("allProducts")) || [];
+
+/* FIND PRODUCT */
+
+const foundProduct =
+allProducts.find(product =>
+product.name.toLowerCase().includes(searchValue)
+);
+
+/* OPEN PRODUCT */
+
+if(foundProduct){
+
+localStorage.setItem(
+"selectedProduct",
+JSON.stringify(foundProduct)
+);
+
+window.location.href =
+"product.html";
+
+}
+
+else{
+
+alert("Product not found");
+
+}
+
+}
+
+});
+
+function loadNavbar() {
+
+    const cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    const wishlist =
+    JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    const user =
+    localStorage.getItem("loggedInUser");
+
+    const cartCount =
+    document.getElementById("cartCount");
+
+    const wishlistCount =
+    document.getElementById("wishlistCount");
+
+    const userSection =
+    document.getElementById("userSection");
+
+    if(cartCount){
+        cartCount.innerText = cart.length;
+    }
+
+    if(wishlistCount){
+        wishlistCount.innerText = wishlist.length;
+    }
+
+    if(userSection && user){
+
+       userSection.innerHTML = `
+<span class="user-name">
+Hi, ${user}
+</span>
+`;
+    }
+
+}
+loadNavbar();
+
+
+
+</script>
+
+<script src="navbar.js"></script>
+
+</body>
+</html>

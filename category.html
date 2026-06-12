@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Nykaa Clone</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<!-- TOP HEADER -->
+
+<div class="top-header">
+
+<div class="offer">
+BEAUTY BONANZA Get Your Amazing Deals
+</div>
+
+<div class="top-links">
+
+<span>
+<i class="fa-solid fa-mobile-screen"></i>
+Get App
+</span>
+
+<span>
+<i class="fa-solid fa-location-dot"></i>
+Store & Events
+</span>
+
+<span>
+<i class="fa-regular fa-credit-card"></i>
+Gift Card
+</span>
+
+<span>
+<i class="fa-regular fa-circle-question"></i>
+Help
+</span>
+
+</div>
+
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+NYKAA
+</div>
+
+<ul class="nav-menu">
+
+<li>Categories</li>
+<li>Brands</li>
+<li>Luxe</li>
+<li>Nykaa Fashion</li>
+<li>Beauty Advice</li>
+
+</ul>
+
+<div class="nav-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input type="text"
+id="searchInput"
+placeholder="Search Products">
+
+</div>
+
+<button class="signin-btn"
+onclick="openModal()">
+
+Sign In
+
+</button>
+
+
+
+<!-- PROFILE ICON -->
+
+<div class="icon-box"
+onclick="window.location.href='profile.html'">
+
+<i class="fa-regular fa-user"></i>
+
+</div>
+
+<!-- WISHLIST -->
+
+<div class="icon-box"
+onclick="window.location.href='wishlist.html'">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishlistCount">0</span>
+
+</div>
+
+<!-- CART -->
+
+<div class="icon-box"
+onclick="window.location.href='cart.html'">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</div>
+</div>
+
+</nav>
+
+<!-- CATEGORY BAR -->
+
+<div class="category-bar">
+
+<ul>
+
+<!-- MAKEUP -->
+
+<li class="dropdown">
+
+Makeup
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Face Makeup</h4>
+
+<a href="category.html?category=foundation">
+Foundation
+</a>
+
+<a href="category.html?category=concealer">
+Concealer
+</a>
+
+<a href="category.html?category=compact">
+Compact
+</a>
+
+<a href="category.html?category=primer">
+Primer
+</a>
+
+</div>
+
+<div class="menu-column">
+
+<h4>Eye Makeup</h4>
+
+<a href="category.html?category=mascara">
+Mascara
+</a>
+
+<a href="category.html?category=kajal">
+Kajal
+</a>
+
+<a href="category.html?category=eyeshadow">
+Eyeshadow
+</a>
+
+</div>
+
+<div class="menu-column">
+
+<h4>Lips</h4>
+
+<a href="category.html?category=lipstick">
+Lipstick
+</a>
+
+<a href="category.html?category=lipbalm">
+Lip Balm
+</a>
+
+<a href="category.html?category=lipgloss">
+Lip Gloss
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!-- SKIN -->
+
+<li class="dropdown">
+
+Skin
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Skin Care</h4>
+
+<a href="category.html?category=facewash">
+Face Wash
+</a>
+
+<a href="category.html?category=serum">
+Serum
+</a>
+
+<a href="category.html?category=moisturizer">
+Moisturizer
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!-- HAIR -->
+
+<li class="dropdown">
+
+Hair
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Hair Care</h4>
+
+<a href="category.html?category=shampoo">
+Shampoo
+</a>
+
+<a href="category.html?category=conditioner">
+Conditioner
+</a>
+
+<a href="category.html?category=hairoil">
+Hair Oil
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+<!--Bath & Body-->
+
+<li class="dropdown">
+
+Bath & Body
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Bath & Body</h4>
+
+<a href="category.html?category=Body wash">
+Body wash
+</a>
+
+<a href="category.html?category=Body scrub">
+Body scrub
+</a>
+
+<a href="category.html?category=Body lotion">
+Body lotion
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+<!--Men-->
+
+<li class="dropdown">
+
+Men
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Bath & Body</h4>
+
+<a href="category.html?category=Beard oil">
+Beard oil
+</a>
+
+<a href="category.html?category=Beard wax">
+Beard wax
+</a>
+
+<a href="category.html?category=Beard softener">
+Beard softener
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+<!--Fragrance-->
+
+<li class="dropdown">
+
+Fregrance
+
+<div class="mega-menu">
+
+<div class="menu-column">
+
+<h4>Fragrance</h4>
+
+<a href="category.html?category=Fruity">
+Fruity
+</a>
+
+<a href="category.html?category=Floral">
+Floral
+</a>
+
+<a href="category.html?category=Woody">
+Woody
+</a>
+
+</div>
+
+</div>
+
+</li>
+
+
+
+</ul>
+
+</div>
+
+
+
+<!-- PAGE -->
+
+<div class="category-layout">
+
+<!-- SIDEBAR -->
+
+<div class="filter-sidebar">
+
+
+<div class="filter-section">
+
+    <div class="filter-header" onclick="toggleDropdown('sortOptions')">
+        <span>Sort By</span>
+        <span class="arrow">▼</span>
+    </div>
+
+    <div id="sortOptions" class="filter-options">
+
+        <div onclick="sortProducts('popularity')">
+            Popularity
+        </div>
+
+        <div onclick="sortProducts('discount')">
+            Discount
+        </div>
+
+        <div onclick="sortProducts('name')">
+            Name
+        </div>
+
+        <div onclick="sortProducts('priceLow')">
+            Price: Low To High
+        </div>
+
+        <div onclick="sortProducts('priceHigh')">
+            Price: High To Low
+        </div>
+
+    </div>
+
+</div>
+
+<div class="filter-section">
+
+    <div class="filter-header" onclick="toggleDropdown('priceOptions')">
+        <span>Price</span>
+        <span class="arrow">▼</span>
+    </div>
+
+    <div id="priceOptions" class="filter-options">
+
+        <div onclick="filterPrice(0,499)">
+            Rs. 0 - Rs. 499
+        </div>
+
+        <div onclick="filterPrice(500,999)">
+            Rs. 500 - Rs. 999
+        </div>
+
+        <div onclick="filterPrice(1000,5000)">
+            Rs. 1000+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="filter-item">
+Category
+<i class="fa-solid fa-chevron-down"></i>
+</div>
+
+<div class="filter-item">
+Concern
+<i class="fa-solid fa-chevron-down"></i>
+</div>
+
+<div class="filter-item">
+Discount
+<i class="fa-solid fa-chevron-down"></i>
+</div>
+
+<div class="filter-item">
+Avg Customer Rating
+<i class="fa-solid fa-chevron-down"></i>
+</div>
+
+<div class="filter-item">
+Ingredient
+<i class="fa-solid fa-chevron-down"></i>
+</div>
+
+</div>
+
+<!-- PRODUCTS -->
+
+<div class="category-products-section">
+
+<h1 class="category-heading">
+All Products
+</h1>
+
+<div class="category-products"
+id="categoryProducts">
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+<script>
+
+// GET CATEGORY FROM URL
+
+const params =
+new URLSearchParams(window.location.search);
+
+const selectedCategory =
+params.get("category");
+
+// CHANGE PAGE TITLE
+
+document.querySelector(
+".category-heading"
+).innerText =
+selectedCategory.toUpperCase();
+
+// ALL PRODUCTS
+
+const allProducts = [
+
+{
+category:"skin",
+name:"Nykaa Real Collagen Mask",
+price:260,
+oldPrice:325,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"875853",
+image:"https://images-static.nykaa.com/media/catalog/product/8/2/825aca5NYKAB00001360_1.jpg"},
+
+{
+category:"skin",
+name:"Nykaa Hydra Gel Moisturizer",
+price:424,
+oldPrice:499,
+discount:"15% Off",
+rating:"★★★★☆",
+reviews:"681",
+image:"https://images-static.nykaa.com/media/catalog/product/1/e/1e72cd5NYKAC00002831_1.jpg"},
+
+{
+category:"hair",
+name:"Hair Repair Shampoo",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"12543",
+image:"https://images-static.nykaa.com/media/catalog/product/4/4/44aa09fNYKAB00001334_1.jpg"},
+
+{
+category:"hair",
+name:"Keratin Hair Serum",
+price:549,
+oldPrice:699,
+discount:"18% Off",
+rating:"★★★★☆",
+reviews:"4211",
+image:"https://images-static.nykaa.com/media/catalog/product/8/2/82dc1d1NYKAB00001298_1.jpg"},
+
+{
+category:"tools",
+name:"Professional Makeup Brush",
+price:799,
+oldPrice:999,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"9812",
+image:"https://images-static.nykaa.com/media/catalog/product/7/3/73e75bf8904245706517_1.jpg"
+},
+{
+category:"tools",
+name:"Beauty Blender Set",
+price:499,
+oldPrice:699,
+discount:"28% Off",
+rating:"★★★★☆",
+reviews:"3412",
+image:"https://images-static.nykaa.com/media/catalog/product/1/e/1e72cd5NYKAJ00001014_1.jpg"
+},
+{
+category:"perfume",
+name:"Luxury Vanilla Perfume",
+price:1999,
+oldPrice:2499,
+discount:"20% Off",
+rating:"★★★★★",
+reviews:"9821",
+image:"https://images-static.nykaa.com/media/catalog/product/d/4/d4efa8aPLUMX00000286_01.jpg"},
+{
+category:"perfume",
+name:"Rose Floral Mist",
+price:1499,
+oldPrice:1899,
+discount:"15% Off",
+rating:"★★★★☆",
+reviews:"5421",
+image:"https://images-static.nykaa.com/media/catalog/product/1/1/11a4da38904245706586_1.jpg"},
+
+{
+category:"wanderlust",
+name:"Nykaa Wanderlust Body Milk",
+price:599,
+oldPrice:799,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"8221",
+image:"https://images-static.nykaa.com/media/catalog/product/1/1/11a4da38904245706579_1.jpg"},
+
+{
+category:"wanderlust",
+name:"Wanderlust Shower Gel",
+price:449,
+oldPrice:599,
+discount:"18% Off",
+rating:"★★★★☆",
+reviews:"4211",
+image:"https://images-static.nykaa.com/media/catalog/product/1/1/11a4da38904245708177_1.jpg"},
+
+{
+category:"makeup",
+name:"Lakme Matte Lipstick",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"7841",
+image:"https://images-static.nykaa.com/media/catalog/product/7/b/7b8686c8904245710958_1.jpg"},
+
+{
+category:"makeup",
+name:"Maybelline Foundation",
+price:899,
+oldPrice:1099,
+discount:"18% Off",
+rating:"★★★★☆",
+reviews:"6541",
+image:"https://images-static.nykaa.com/media/catalog/product/1/2/1261a67NYKAC00000106_1.jpg"},
+
+
+{
+category:"foundation",
+name:"Maybelline Fit Me Foundation",
+price:899,
+oldPrice:1099,
+discount:"18% Off",
+rating:"★★★★☆",
+reviews:"6541",
+image:"https://images-static.nykaa.com/media/catalog/product/1/2/1261a67NYKAC00000106_1.jpg"
+},
+
+{
+category:"foundation",
+name:"Lakme Foundation",
+price:699,
+oldPrice:899,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"4500",
+image:"https://images-static.nykaa.com/media/catalog/product/b/3/b3485d78901030742446-first.jpg"
+},
+
+{
+category:"foundation",
+name:"Maybelline Fit Me Foundation",
+price:899,
+oldPrice:1099,
+discount:"18% Off",
+rating:"★★★★☆",
+reviews:"6541",
+image:"https://images-static.nykaa.com/media/catalog/product/9/8/984584f6902395718338_1.jpg"
+},
+
+{
+category:"foundation",
+name:"Lakme mousse Foundation",
+price:799,
+oldPrice:999,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"5200",
+image:"https://images-static.nykaa.com/media/catalog/product/d/b/db453c4LAK_8901030366086_M.jpg"
+},
+
+{
+category:"foundation",
+name:"MAC Studio Fix Foundation",
+price:2499,
+oldPrice:2799,
+discount:"10% Off",
+rating:"★★★★★",
+reviews:"9800",
+image:"https://images-static.nykaa.com/media/catalog/product/e/7/e76fbdfMACXX00001523_1.jpg"
+},
+
+{
+category:"lipstick",
+name:"Lakme Matte Lipstick",
+price:499,
+oldPrice:699,
+discount:"25% Off",
+rating:"★★★★★",
+reviews:"7200",
+image:"https://images-static.nykaa.com/media/catalog/product/d/b/db453c4LAKME00000261_M.jpg"
+},
+
+
+{
+category:"lipstick",
+name:"Maybelline Super Stay vinyl ink Lipstick",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"7200",
+image:"https://images-static.nykaa.com/media/catalog/product/4/7/47e3cf9MAYBE00000403z_1.jpg"
+},
+
+{
+category:"lipstick",
+name:"MAC Ruby Woo Lipstick",
+price:1999,
+oldPrice:2299,
+discount:"13% Off",
+rating:"★★★★★",
+reviews:"5000",
+image:"https://images-static.nykaa.com/media/catalog/product/b/5/b560771773602685189_1.png"
+},
+
+{
+category:"lipbalm",
+name:"Nivea Lip Balm",
+price:199,
+oldPrice:249,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"6200",
+image:"https://images-static.nykaa.com/media/catalog/product/d/7/d70feb34005900314321_o1.jpg"
+},
+
+{
+category:"lipbalm",
+name:"Himalaya Lip Balm",
+price:149,
+oldPrice:199,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"4200",
+image:"https://images-static.nykaa.com/media/catalog/product/3/2/323ffa1HIMAL00000048ab_1.jpg"
+},
+
+{
+category:"lipgloss",
+name:"Colorbar Lip Gloss",
+price:599,
+oldPrice:799,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"3100",
+image:"https://images-static.nykaa.com/uploads/d7140100-8a68-43f7-8d1a-c512ea6bb8aa.jpg?tr=cm-pad_resize,w-1800"
+},
+
+{
+category:"lipgloss",
+name:"Swiss Beauty Lip Gloss",
+price:349,
+oldPrice:499,
+discount:"30% Off",
+rating:"★★★★☆",
+reviews:"2200",
+image:"https://images-static.nykaa.com/media/catalog/product/e/c/ec51e23SWIAC00001453_1x.jpg"
+},
+
+{
+category:"kajal",
+name:"Nykaa Black Kajal",
+price:299,
+oldPrice:399,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"5200",
+image:"https://images-static.nykaa.com/media/catalog/product/f/2/f2fe195NYKAC00000132-az_1.jpg"
+},
+
+
+{
+category:"kajal",
+name:"Lakme Eyeconic Kajal",
+price:249,
+oldPrice:349,
+discount:"29% Off",
+rating:"★★★★★",
+reviews:"15000",
+image:"https://images-static.nykaa.com/media/catalog/product/6/a/6abe4eaLAKME00000332_1.jpg"
+},
+
+{
+category:"mascara",
+name:"Maybelline Mascara",
+price:699,
+oldPrice:899,
+discount:"20% Off",
+rating:"★★★★★",
+reviews:"8200",
+image:"https://images-static.nykaa.com/media/catalog/product/a/3/a398c6030079236_MME-newadd_1.jpg"
+},
+
+{
+category:"mascara",
+name:"Maybelline Sky High Mascara",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"9100",
+image:"https://images-static.nykaa.com/media/catalog/product/0/0/00bbb89MAYBE00000375_1.jpg"
+},
+
+{
+category:"mascara",
+name:"Lakme Eyeconic Mascara",
+price:499,
+oldPrice:699,
+discount:"28% Off",
+rating:"★★★★☆",
+reviews:"4300",
+image:"https://images-static.nykaa.com/media/catalog/product/a/b/ab0867eLAKME00000299_x1.jpg"
+},
+
+{
+category:"serum",
+name:"Minimalist Vitamin C Serum",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★☆",
+reviews:"4100",
+image:"https://images-static.nykaa.com/media/catalog/product/8/b/8b5353d8906128101082_1.jpg"
+},
+
+{
+category:"serum",
+name:"The Derma Co Serum",
+price:799,
+oldPrice:999,
+discount:"20% Off",
+rating:"★★★★★",
+reviews:"5200",
+image:"https://images-static.nykaa.com/media/catalog/product/f/d/fd291ac8906087778677_1.jpg"
+},
+
+{
+category:"serum",
+name:"Plum Vitamin C Serum",
+price:649,
+oldPrice:799,
+discount:"19% Off",
+rating:"★★★★☆",
+reviews:"3900",
+image:"https://images-static.nykaa.com/media/catalog/product/7/0/7078024PLUMX00000068_01.jpg"
+},
+
+{
+category:"shampoo",
+name:"Loreal Shampoo",
+price:599,
+oldPrice:799,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"3500",
+image:"https://images-static.nykaa.com/media/catalog/product/a/c/ace0642LOREA00000356_1.jpg"
+},
+
+{
+category:"shampoo",
+name:"L'Oreal Total Repair Shampoo",
+price:599,
+oldPrice:799,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"3500",
+image:"https://images-static.nykaa.com/media/catalog/product/a/c/ace06428901526588985_1.jpg"
+},
+
+{
+category:"shampoo",
+name:"Tresemme Keratin Shampoo",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"7100",
+image:"https://images-static.nykaa.com/media/catalog/product/8/8/88e09af8901030704680_1.jpg"
+},
+
+{
+category:"shampoo",
+name:"Dove Intense Repair Shampoo",
+price:449,
+oldPrice:599,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"5400",
+image:"https://images-static.nykaa.com/media/catalog/product/c/e/ce8b3198901030704659_1.jpg"
+},
+
+{
+category:"concealer",
+name:"Maybelline Instant Age Rewind",
+price:699,
+oldPrice:899,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"8500",
+image:"https://images-static.nykaa.com/media/catalog/product/7/6/76c9ce3D6902395677383_1.jpg"
+},
+
+{
+category:"concealer",
+name:"Lakme Concealer",
+price:499,
+oldPrice:699,
+discount:"28% Off",
+rating:"★★★★☆",
+reviews:"4100",
+image:"https://images-static.nykaa.com/media/catalog/product/d/b/db453c4LAKME00000324_M.jpg"
+},
+
+{
+category:"concealer",
+name:"Swiss Beauty Concealer",
+price:349,
+oldPrice:499,
+discount:"30% Off",
+rating:"★★★★☆",
+reviews:"3200",
+image:"https://images-static.nykaa.com/media/catalog/product/6/8/68f1d0eNYSWISSB00316_1w.jpg"
+},
+
+{
+category:"compact",
+name:"Lakme Compact Powder",
+price:399,
+oldPrice:499,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"5500",
+image:"https://images-static.nykaa.com/media/catalog/product/8/8/88de6ddLAK_8901030366734_M.jpg"
+},
+
+{
+category:"compact",
+name:"Maybelline Compact",
+price:499,
+oldPrice:649,
+discount:"23% Off",
+rating:"★★★★☆",
+reviews:"6200",
+image:"https://images-static.nykaa.com/media/catalog/product/0/0/00bbb89MAYBE00001314_1.jpg"
+},
+
+{
+category:"primer",
+name:"Lakme Primer",
+price:799,
+oldPrice:999,
+discount:"20% Off",
+rating:"★★★★★",
+reviews:"4500",
+image:"https://images-static.nykaa.com/media/catalog/product/0/0/0060d708901030790065-new_1.jpg"
+},
+
+{
+category:"primer",
+name:"Colorbar Primer",
+price:899,
+oldPrice:1199,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"3800",
+image:"https://images-static.nykaa.com/media/catalog/product/9/8/98e21ac8904052433385_1.jpg"
+},
+
+{
+category:"eyeshadow",
+name:"Huda Beauty Palette",
+price:1499,
+oldPrice:1899,
+discount:"21% Off",
+rating:"★★★★★",
+reviews:"4200",
+image:"https://images-static.nykaa.com/media/catalog/product/4/c/4cc62f76291106034264_1.jpg"
+},
+
+{
+category:"eyeshadow",
+name:"Swiss Beauty Eyeshadow",
+price:599,
+oldPrice:799,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"2800",
+image:"https://images-static.nykaa.com/media/catalog/product/1/e/1ed12108904325010619_x1.jpg"
+},
+
+{
+category:"facewash",
+name:"Mamaearth Face Wash",
+price:349,
+oldPrice:449,
+discount:"22% Off",
+rating:"★★★★☆",
+reviews:"5100",
+image:"https://images-static.nykaa.com/media/catalog/product/b/d/bd1d7fa8904417311549_1.jpg"
+},
+
+{
+category:"facewash",
+name:"Cetaphil Face Wash",
+price:499,
+oldPrice:649,
+discount:"23% Off",
+rating:"★★★★★",
+reviews:"6800",
+image:"https://images-static.nykaa.com/media/catalog/product/9/e/9ed9f93NYCETA0000010_1.jpg"
+},
+
+{
+category:"moisturizer",
+name:"Cetaphil Moisturizer",
+price:599,
+oldPrice:749,
+discount:"20% Off",
+rating:"★★★★★",
+reviews:"6200",
+image:"https://images-static.nykaa.com/media/catalog/product/9/e/9ed9f93CETAP00000114_1.jpg"
+},
+
+{
+category:"moisturizer",
+name:"Nivea Soft Moisturizer",
+price:299,
+oldPrice:399,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"8900",
+image:"https://images-static.nykaa.com/media/catalog/product/1/a/1aaa3584005808679829_1.jpg"
+},
+
+{
+category:"moisturizer",
+name:"Dot & Key Moisturizer",
+price:545,
+oldPrice:695,
+discount:"22% Off",
+rating:"★★★★☆",
+reviews:"3500",
+image:"https://images-static.nykaa.com/media/catalog/product/1/b/1b14b3eDOTKE00000199_e1.jpg"
+},
+
+{
+category:"conditioner",
+name:"Tresemme Conditioner",
+price:549,
+oldPrice:699,
+discount:"21% Off",
+rating:"★★★★☆",
+reviews:"4300",
+image:"https://images-static.nykaa.com/media/catalog/product/8/8/88e09af8901030751677_1.jpg"
+},
+
+{
+category:"conditioner",
+name:"Dove Conditioner",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★☆",
+reviews:"3900",
+image:"https://images-static.nykaa.com/media/catalog/product/e/5/e5e22b38901030810435_1.jpg"
+},
+
+{
+category:"conditioner",
+name:"L'Oreal Conditioner",
+price:499,
+oldPrice:649,
+discount:"23% Off",
+rating:"★★★★★",
+reviews:"4200",
+image:"https://images-static.nykaa.com/media/catalog/product/f/b/fb9fe0fLOREA00000357_1.jpg"
+},
+
+{
+category:"hairoil",
+name:"Parachute Coconut Oil",
+price:249,
+oldPrice:349,
+discount:"29% Off",
+rating:"★★★★★",
+reviews:"9800",
+image:"https://images-static.nykaa.com/media/catalog/product/9/0/903d4d58901088158831_1.jpg"
+},
+
+{
+category:"hairoil",
+name:"Indulekha Hair Oil",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★☆",
+reviews:"6500",
+image:"https://images-static.nykaa.com/media/catalog/product/6/d/6dfd7c58901030793523_1.jpg"
+},
+
+{
+category:"hairoil",
+name:"Dabur Amla Hair Oil",
+price:199,
+oldPrice:299,
+discount:"33% Off",
+rating:"★★★★☆",
+reviews:"7300",
+image:"https://images-static.nykaa.com/media/catalog/product/3/7/3797aca8901207038402_1.png"
+},
+
+{
+category:"Body wash",
+name:"Nivea Body Wash",
+price:299,
+oldPrice:399,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"3200",
+image:"https://images-static.nykaa.com/media/catalog/product/1/a/1aaa358N_4005808020133_1.jpg"
+},
+
+{
+category:"Body wash",
+name:"Dove Deep Moisture Body Wash",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★★",
+reviews:"4500",
+image:"https://images-static.nykaa.com/media/catalog/product/3/3/336a34cDOVEX00000118_1.jpg"
+},
+
+{
+category:"Body wash",
+name:"Plum Body Wash",
+price:349,
+oldPrice:499,
+discount:"30% Off",
+rating:"★★★★☆",
+reviews:"2100",
+image:"https://images-static.nykaa.com/media/catalog/product/3/3/33a5554PLUMX00000177_1140624.jpg"
+},
+
+
+{
+category:"Body scrub",
+name:"MCaffeine Coffee Body Scrub",
+price:449,
+oldPrice:599,
+discount:"25% Off",
+rating:"★★★★★",
+reviews:"6200",
+image:"https://images-static.nykaa.com/media/catalog/product/1/1/1185643NYKMCF0000002_2.jpg"
+},
+
+{
+category:"Body scrub",
+name:"Plum Body Scrub",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★☆",
+reviews:"3100",
+image:"https://images-static.nykaa.com/media/catalog/product/7/a/7a5dadf8906118410774_1007231.jpg"
+},
+
+{
+category:"Body scrub",
+name:"Dove Exfoliating Scrub",
+price:499,
+oldPrice:699,
+discount:"29% Off",
+rating:"★★★★☆",
+reviews:"2400",
+image:"https://images-static.nykaa.com/media/catalog/product/c/7/c75eb2c11111002029_1.jpg"
+},
+
+{
+category:"Body lotion",
+name:"Nivea Body Lotion",
+price:299,
+oldPrice:399,
+discount:"25% Off",
+rating:"★★★★★",
+reviews:"9200",
+image:"https://images-static.nykaa.com/media/catalog/product/1/e/1e4d49f8904256008198_1.jpg"
+},
+
+{
+category:"Body lotion",
+name:"Vaseline Body Lotion",
+price:349,
+oldPrice:449,
+discount:"22% Off",
+rating:"★★★★☆",
+reviews:"7500",
+image:"https://images-static.nykaa.com/media/catalog/product/d/6/d6d00518901030733635_01a.jpg"
+},
+
+{
+category:"Body lotion",
+name:"Dove Nourishing Lotion",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★☆",
+reviews:"5100",
+image:"https://images-static.nykaa.com/media/catalog/product/1/0/10ed05dDOVEX00000055_NEW_1.jpg"
+},
+
+{
+category:"Beard oil",
+name:"Beardo Beard Oil",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★★",
+reviews:"6200",
+image:"https://images-static.nykaa.com/media/catalog/product/e/e/eede8b3SNYBEARDO00048_1.jpg"
+},
+
+{
+category:"Beard oil",
+name:"Ustraa Beard Oil",
+price:499,
+oldPrice:649,
+discount:"23% Off",
+rating:"★★★★☆",
+reviews:"4200",
+image:"https://images-static.nykaa.com/media/catalog/product/a/0/a05d9a68904223818614_1.jpg"
+},
+
+{
+category:"Beard oil",
+name:"The Man Company Beard Oil",
+price:549,
+oldPrice:699,
+discount:"21% Off",
+rating:"★★★★☆",
+reviews:"3900",
+image:"https://images-static.nykaa.com/media/catalog/product/1/f/1f231528907367001003_1.jpg"
+},
+
+{
+category:"Beard wax",
+name:"Beardo Beard Wax",
+price:349,
+oldPrice:499,
+discount:"30% Off",
+rating:"★★★★☆",
+reviews:"2500",
+image:"https://images-static.nykaa.com/media/catalog/product/e/e/eede8b3S8906084790702_1.jpg"
+},
+
+{
+category:"Beard softener",
+name:"Ustraa Beard softener",
+price:399,
+oldPrice:549,
+discount:"27% Off",
+rating:"★★★★☆",
+reviews:"2200",
+image:"https://images-static.nykaa.com/media/catalog/product/7/5/750fd7e8904223815859_1.jpg"
+},
+
+{
+category:"Beard softener",
+name:"Beardo Beard Softener",
+price:449,
+oldPrice:599,
+discount:"25% Off",
+rating:"★★★★☆",
+reviews:"1800",
+image:"https://images-static.nykaa.com/media/catalog/product/e/e/eede8b3SBEAAA00000152_1.jpg"
+},
+
+
+{
+category:"Fruity",
+name:"Berry Blast Perfume",
+price:1499,
+oldPrice:1899,
+discount:"21% Off",
+rating:"★★★★☆",
+reviews:"3400",
+image:"https://images-static.nykaa.com/media/catalog/product/f/0/f07a22bNYKAF00000028_r1.jpg"
+},
+
+{
+category:"Fruity",
+name:"Renee Bloom Perfume",
+price:1699,
+oldPrice:2099,
+discount:"19% Off",
+rating:"★★★★★",
+reviews:"2800",
+image:"https://images-static.nykaa.com/media/catalog/product/2/e/2edc214RENEE00000301_1.jpg"
+},
+
+{
+category:"Floral",
+name:"Rose Oud Clean Perfume",
+price:1799,
+oldPrice:2299,
+discount:"22% Off",
+rating:"★★★★★",
+reviews:"4200",
+image:"https://images-static.nykaa.com/media/catalog/product/9/c/9cd7272SECAE00000044_1.jpg"
+},
+
+{
+category:"Floral",
+name:"Vanilla Mist Perfume",
+price:1599,
+oldPrice:1999,
+discount:"20% Off",
+rating:"★★★★☆",
+reviews:"2600",
+image:"https://images-static.nykaa.com/media/catalog/product/8/1/81ebb61AQUAA00000177_1a.jpg"
+},
+
+{
+category:"Woody",
+name:"Engage Verona Perfume",
+price:1999,
+oldPrice:2499,
+discount:"20% Off",
+rating:"★★★★★",
+reviews:"3900",
+image:"https://images-static.nykaa.com/media/catalog/product/d/8/d857dafENGAG00000016a_a1.jpg"
+},
+
+{
+category:"Woody",
+name:"Oud Luxury Perfume",
+price:2499,
+oldPrice:2999,
+discount:"17% Off",
+rating:"★★★★★",
+reviews:"5100",
+image:"https://images-static.nykaa.com/media/catalog/product/7/7/7760c28AJMAL00000142ab_ab1.jpg"
+}
+
+];
+
+
+
+// FILTER PRODUCTS
+
+const filteredProducts =
+allProducts.filter(product =>
+
+product.category === selectedCategory
+
+);
+
+// DISPLAY PRODUCTS
+
+const container =
+document.getElementById("categoryProducts");
+
+container.innerHTML =
+filteredProducts.map((product,index) => `
+
+<div class="nykaa-product-card"
+onclick="openProductPage(${index})">
+
+<p class="featured-label">
+FEATURED
+</p>
+
+<img src="${product.image}">
+
+<h3>${product.name}</h3>
+
+<div class="price-row">
+
+<span class="old-price">
+₹${product.oldPrice}
+</span>
+
+<span class="new-price">
+₹${product.price}
+</span>
+
+<span class="discount-text">
+${product.discount}
+</span>
+
+</div>
+
+<div class="rating-row">
+
+${product.rating}
+
+<span>
+( ${product.reviews} )
+</span>
+
+</div>
+
+</div>
+
+`).join('');
+
+function openProductPage(index){
+
+localStorage.setItem(
+"selectedProduct",
+JSON.stringify(filteredProducts[index])
+);
+
+window.location.href =
+"product.html";
+
+}
+
+</script>
+
+
+<script src="navbar.js"></script>
+
+</body>
+</html>
